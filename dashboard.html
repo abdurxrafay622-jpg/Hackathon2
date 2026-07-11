@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaintainIQ - Internal Dashboard</title>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+      <link rel="stylesheet" href="dashboard.css">
+    </head>
+<body>
+
+    <div class="dashboard-container">
+        <h1>Welcome to the MaintainIQ Dashboard</h1>
+        
+        <button id="logoutBtn">Log Out</button>
+    </div>
+
+    <div class="add-asset-container">
+  <h3>Register New Asset</h3>
+  
+  <input type="text" id="assetName" placeholder="Asset Name (e.g., Classroom Projector)" required>
+  <select id="assetCategory">
+    <option value="Electronics">Electronics</option>
+    <option value="HVAC">HVAC</option>
+    <option value="Furniture">Furniture</option>
+  </select>
+  <input type="text" id="assetLocation" placeholder="Location (e.g., Room 101)" required>
+  
+  <button id="addAssetBtn">Save Asset & Generate QR</button>
+  
+  <p id="assetMessage"></p>
+
+<div id="qrcode" style="width:150px; height:150px;"></div>
+      
+
+  <hr style="margin: 40px 0;">
+
+<div class="tickets-container">
+    <h2>Open Maintenance Tickets</h2>
+    
+    <div id="ticketsList">
+        <p>Loading tickets...</p>
+    </div>
+</div>
+
+
+
+</div>
+
+
+
+    <script type="module" src="dashboard.js"></script>
+
+</body>
+</html>

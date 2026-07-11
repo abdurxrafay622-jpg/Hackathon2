@@ -1,0 +1,52 @@
+body {
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+    color: #333;
+}
+
+.dashboard-container, .add-asset-container, .tickets-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Form Styling */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #764ba2;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#logoutBtn { background: #d9534f; }
+
+/* Ticket Cards */
+#ticketsList div {
+    background: #f9f9f9;
+    border-left: 5px solid #764ba2;
+}
+
+#qrcode {
+    margin-top: 20px;
+    padding: 10px;
+    background: white;
+    display: inline-block;
+}

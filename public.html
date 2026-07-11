@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaintainIQ - Asset Details</title>
+    <link rel="stylesheet" href="public.css">
+</head>
+<body>
+
+    <div class="public-container">
+        <h1>Asset Details</h1>
+        
+        <h2 id="displayName">Loading asset...</h2>
+        <p><strong>Code:</strong> <span id="displayCode">-</span></p>
+        <p><strong>Location:</strong> <span id="displayLocation">-</span></p>
+        <p><strong>Status:</strong> <span id="displayStatus">-</span></p>
+
+        <hr>
+        
+        <button id="reportIssueBtn">Report an Issue</button>
+
+    <div id="reportFormContainer" style="display: none; margin-top: 20px; border-top: 1px dashed #ccc; padding-top: 15px;">
+        <h3>Submit a Maintenance Ticket</h3>
+        
+        <label for="issueDescription">What is the problem?</label><br>
+        <textarea id="issueDescription" placeholder="Describe the issue in detail..." rows="4" required></textarea>
+        <br><br>
+
+        <label for="issueSeverity">Severity Level:</label><br>
+        <select id="issueSeverity">
+            <option value="Low">Low (Still usable, e.g., minor scratch)</option>
+            <option value="Medium">Medium (Partially working, e.g., flickering screen)</option>
+            <option value="High">High (Completely broken, e.g., won't turn on)</option>
+        </select>
+        <br><br>
+
+        <button id="submitTicketBtn">Submit Report</button>
+        <button id="cancelReportBtn" style="background-color: #888;">Cancel</button>
+    </div>
+    
+    <p id="ticketMessage" style="margin-top: 15px; font-weight: bold;"></p>
+</div>
+
+    <script type="module" src="public.js"></script>
+
+</body>
+</html>

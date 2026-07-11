@@ -1,0 +1,44 @@
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.public-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: left;
+}
+
+h1 { color: #764ba2; margin-bottom: 1.5rem; text-align: center; }
+
+/* Responsive Form Controls */
+textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    margin-right: 10px;
+}
+
+#reportIssueBtn { background: #764ba2; width: 100%; }
+#submitTicketBtn { background: #4CAF50; }
+#cancelReportBtn { background: #888; }
